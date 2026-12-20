@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+/ndt_tests_corrigido.csv
+/docs/fase_1/
+/docs/fase_2/
+/relatorio/fase_1_v2/figuras/
+/relatorio/fase_1_v2/tabelas/
